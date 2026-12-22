@@ -221,3 +221,81 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+gitignore
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Ignore all __init__.py files
+__init__.py
+
+# Ignore all Python cache directories
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.so
+
+# Testing and build artefacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Crawler output, snapshots, and runtime logs
+*.log
+/some/database/db.py
+/some/settings.py
+/setup.py
+/some.egg
+*.json
+some/*.csv
+some/*.html
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Node artefacts
+node_modules/
+
+
+
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+venv38/
+.venv/
+
+# Scrapy generated files
+.scrapy/
+*.log
+
+# Scrapyd generated files (if stored inside this project)
+eggs/
+dbs/
+logs/
+items/
+
+# Build and deployment files
+build/
+dist/
+*.egg-info/
